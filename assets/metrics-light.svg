@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="128" viewBox="0 0 1200 128" role="img" aria-label="Verified Public Research Metrics">
+  <rect x="0.75" y="0.75" width="286" height="126.5" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+  <rect x="0.75" y="0.75" width="286" height="4" rx="2" fill="#DC2626" />
+  <text x="22" y="34" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">PUBLISHED ADVISORIES</text>
+  <text x="22" y="76" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="34" font-weight="700">5</text>
+  <text x="54" y="76" fill="#B91C1C" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">4 CVEs · 1 GHSA</text>
+  <text x="22" y="104" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">1 Critical · 2 High · 2 Medium</text>
+
+  <rect x="304.75" y="0.75" width="286" height="126.5" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+  <rect x="304.75" y="0.75" width="286" height="4" rx="2" fill="#0284C7" />
+  <text x="326" y="34" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">CERN / ZENODO ARCHIVE</text>
+  <text x="326" y="76" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="34" font-weight="700">2 DOIs</text>
+  <text x="438" y="76" fill="#0369A1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">math.NT</text>
+  <text x="326" y="104" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Formal Groups &amp; Prime Gaps</text>
+
+  <rect x="608.75" y="0.75" width="286" height="126.5" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+  <rect x="608.75" y="0.75" width="286" height="4" rx="2" fill="#059669" />
+  <text x="630" y="34" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">FORMAL VERIFICATION</text>
+  <text x="630" y="76" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="34" font-weight="700">0 sorry</text>
+  <text x="768" y="76" fill="#047857" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">Lean 4</text>
+  <text x="630" y="104" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Lean v4.37.0-rc1 + mpmath.iv</text>
+
+  <rect x="912.75" y="0.75" width="286.5" height="126.5" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+  <rect x="912.75" y="0.75" width="286.5" height="4" rx="2" fill="#D97706" />
+  <text x="934" y="34" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">UPSTREAM SECURITY</text>
+  <text x="934" y="76" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="34" font-weight="700">3 PRs</text>
+  <text x="1032" y="76" fill="#B45309" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">+ rynxs-agentos</text>
+  <text x="934" y="104" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Go · TypeScript · Swift · K8s</text>
+</svg>
