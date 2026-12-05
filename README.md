@@ -53,7 +53,7 @@ Only publicly disclosed and patched advisories are listed here. Active coordinat
     <td width="50%" valign="top">
       <strong>Paper I · Arithmetic Geometry (<code>math.NT · math.AG</code>)</strong><br />
       <sub>MSC <code>14L05, 11S31</code> · 8 pages</sub>
-      <p><strong>Mixed $(e, f)$ Eisenstein–Honda Formal Groups: Frobenius Potentials, Torsion Ramification, and Mod-$p$ Ribet–Stickelberger–Serre Classification</strong></p>
+      <p><strong>Mixed (<i>e</i>, <i>f</i>) Eisenstein–Honda Formal Groups: Frobenius Potentials, Torsion Ramification, and Mod-<i>p</i> Ribet–Stickelberger–Serre Classification</strong></p>
       <a href="https://doi.org/10.5281/zenodo.24794953"><img src="https://img.shields.io/badge/Zenodo_DOI-10.5281%2Fzenodo.24794953-0284C7?style=flat-square" alt="Paper I DOI" /></a>
       <img src="https://img.shields.io/badge/Lean_v4.37.0--rc1-0_sorry-10B981?style=flat-square" alt="Lean 4 Verified" /><br /><br />
       <a href="https://berkansal.com/papers/paper1-eisenstein-honda-formal-groups.pdf">PDF Preprint</a> ·
