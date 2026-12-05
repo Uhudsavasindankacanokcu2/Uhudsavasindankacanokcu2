@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Berkan Sal — Security Researcher, EE Engineer &amp; Formal Verification">
+  <defs>
+    <linearGradient id="rule-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1D4ED8" />
+      <stop offset="55%" stop-color="#047857" />
+      <stop offset="100%" stop-color="#C2410C" />
+    </linearGradient>
+    <clipPath id="plate-clip-light">
+      <rect x="850" y="24" width="310" height="212" rx="8" />
+    </clipPath>
+  </defs>
+
+  <!-- Outer archival canvas -->
+  <rect width="1200" height="260" rx="10" fill="#F7F5EE" />
+  <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="9.25" fill="none" stroke="#D6D2C4" stroke-width="1.5" />
+
+  <!-- Subtle architectural vertical index lines -->
+  <g stroke="#EAE6DA" stroke-width="1">
+    <line x1="48" y1="0" x2="48" y2="260" />
+    <line x1="826" y1="0" x2="826" y2="260" />
+    <line x1="48" y1="218" x2="826" y2="218" />
+  </g>
+
+  <!-- Top chromatic spectrum hairline -->
+  <rect x="48" y="34" width="96" height="2.5" rx="1.25" fill="url(#rule-light)" />
+
+  <!-- Kicker & Coordinates -->
+  <text x="48" y="60" fill="#6E6D66" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.6" font-weight="500">
+    BERKAN SAL  ·  ANKARA 39°55′N  ·  ORCID 0009-0009-5735-5367
+  </text>
+
+  <!-- Editorial Headline -->
+  <text x="48" y="114" fill="#141518" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="44" letter-spacing="-0.8">
+    Designing systems,
+  </text>
+  <text x="48" y="160" fill="#141518" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="600" letter-spacing="-1.0">
+    breaking <tspan fill="#C2410C">assumptions.</tspan>
+  </text>
+
+  <!-- Subtitle -->
+  <text x="48" y="196" fill="#3F4147" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">
+    Security Researcher · Electrical &amp; Electronics Engineer · Lean 4 &amp; Number Theory
+  </text>
+
+  <!-- Footer index legend -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500">
+    <circle cx="54" cy="237" r="3.5" fill="#C2410C" />
+    <text x="65" y="241" fill="#6E6D66">C/C++ &amp; K8s Security</text>
+
+    <circle cx="244" cy="237" r="3.5" fill="#1D4ED8" />
+    <text x="255" y="241" fill="#6E6D66">5 Published CVEs/GHSAs</text>
+
+    <circle cx="446" cy="237" r="3.5" fill="#047857" />
+    <text x="457" y="241" fill="#6E6D66">Lean 4 (0 sorry)</text>
+
+    <circle cx="604" cy="237" r="3.5" fill="#B45309" />
+    <text x="615" y="241" fill="#6E6D66">2 Zenodo / CERN DOIs</text>
+  </g>
+
+  <!-- Right-hand mathematical monograph plate -->
+  <rect x="850" y="24" width="310" height="212" rx="8" fill="#FFFFFF" stroke="#D6D2C4" stroke-width="1.2" />
+
+  <g clip-path="url(#plate-clip-light)">
+    <!-- Coordinate axes inside plate -->
+    <g stroke="#EAE6DA" stroke-width="1">
+      <line x1="850" y1="144" x2="1160" y2="144" />
+      <line x1="1005" y1="24" x2="1005" y2="236" />
+    </g>
+
+    <!-- 3rd-order Hilbert curve -->
+    <path d="M933.0 202.0 L933.0 181.4 L953.6 181.4 L953.6 202.0 L974.1 202.0 L994.7 202.0 L994.7 181.4 L974.1 181.4 L974.1 160.9 L994.7 160.9 L994.7 140.3 L974.1 140.3 L953.6 140.3 L953.6 160.9 L933.0 160.9 L933.0 140.3 L933.0 119.7 L953.6 119.7 L953.6 99.1 L933.0 99.1 L933.0 78.6 L933.0 58.0 L953.6 58.0 L953.6 78.6 L974.1 78.6 L974.1 58.0 L994.7 58.0 L994.7 78.6 L994.7 99.1 L974.1 99.1 L974.1 119.7 L994.7 119.7 L1015.3 119.7 L1035.9 119.7 L1035.9 99.1 L1015.3 99.1 L1015.3 78.6 L1015.3 58.0 L1035.9 58.0 L1035.9 78.6 L1056.4 78.6 L1056.4 58.0 L1077.0 58.0 L1077.0 78.6 L1077.0 99.1 L1056.4 99.1 L1056.4 119.7 L1077.0 119.7 L1077.0 140.3 L1077.0 160.9 L1056.4 160.9 L1056.4 140.3 L1035.9 140.3 L1015.3 140.3 L1015.3 160.9 L1035.9 160.9 L1035.9 181.4 L1015.3 181.4 L1015.3 202.0 L1035.9 202.0 L1056.4 202.0 L1056.4 181.4 L1077.0 181.4 L1077.0 202.0" fill="none" stroke="#3B82F6" stroke-width="1.35" stroke-opacity="0.52" stroke-linecap="square" stroke-linejoin="miter" />
+
+    <!-- Secondary Fourier harmonic -->
+    <path d="M889.0 146.0 L890.5 146.2 L891.9 146.5 L893.4 146.7 L894.8 146.9 L896.2 147.1 L897.7 147.2 L899.1 147.3 L900.6 147.4 L902.0 147.3 L903.5 147.2 L905.0 147.0 L906.4 146.8 L907.9 146.4 L909.3 146.0 L910.8 145.5 L912.2 145.0 L913.6 144.3 L915.1 143.6 L916.5 142.9 L918.0 142.1 L919.5 141.3 L920.9 140.5 L922.4 139.6 L923.8 138.8 L925.2 138.0 L926.7 137.3 L928.1 136.6 L929.6 136.0 L931.0 135.5 L932.5 135.1 L934.0 134.9 L935.4 134.8 L936.9 134.9 L938.3 135.1 L939.8 135.5 L941.2 136.1 L942.6 136.9 L944.1 137.9 L945.5 139.0 L947.0 140.2 L948.5 141.7 L949.9 143.2 L951.4 144.8 L952.8 146.5 L954.2 148.3 L955.7 150.1 L957.1 151.8 L958.6 153.6 L960.0 155.2 L961.5 156.7 L963.0 158.1 L964.4 159.3 L965.9 160.2 L967.3 161.0 L968.8 161.5 L970.2 161.7 L971.6 161.6 L973.1 161.2 L974.5 160.5 L976.0 159.5 L977.5 158.2 L978.9 156.6 L980.4 154.8 L981.8 152.7 L983.2 150.4 L984.7 147.9 L986.1 145.3 L987.6 142.6 L989.0 139.9 L990.5 137.2 L992.0 134.5 L993.4 131.9 L994.9 129.5 L996.3 127.3 L997.8 125.3 L999.2 123.5 L1000.6 122.1 L1002.1 121.0 L1003.5 120.3 L1005.0 120.0 L1006.5 120.3 L1007.9 121.0 L1009.4 122.1 L1010.8 123.5 L1012.2 125.3 L1013.7 127.3 L1015.1 129.5 L1016.6 131.9 L1018.0 134.5 L1019.5 137.2 L1021.0 139.9 L1022.4 142.6 L1023.9 145.3 L1025.3 147.9 L1026.8 150.4 L1028.2 152.7 L1029.7 154.8 L1031.1 156.6 L1032.5 158.2 L1034.0 159.5 L1035.5 160.5 L1036.9 161.2 L1038.3 161.6 L1039.8 161.7 L1041.2 161.5 L1042.7 161.0 L1044.2 160.2 L1045.6 159.3 L1047.0 158.1 L1048.5 156.7 L1050.0 155.2 L1051.4 153.6 L1052.8 151.8 L1054.3 150.1 L1055.8 148.3 L1057.2 146.5 L1058.7 144.8 L1060.1 143.2 L1061.5 141.7 L1063.0 140.2 L1064.5 139.0 L1065.9 137.9 L1067.3 136.9 L1068.8 136.1 L1070.2 135.5 L1071.7 135.1 L1073.2 134.9 L1074.6 134.8 L1076.0 134.9 L1077.5 135.1 L1079.0 135.5 L1080.4 136.0 L1081.8 136.6 L1083.3 137.3 L1084.8 138.0 L1086.2 138.8 L1087.7 139.6 L1089.1 140.5 L1090.5 141.3 L1092.0 142.1 L1093.5 142.9 L1094.9 143.6 L1096.3 144.3 L1097.8 145.0 L1099.2 145.5 L1100.7 146.0 L1102.2 146.4 L1103.6 146.8 L1105.0 147.0 L1106.5 147.2 L1108.0 147.3 L1109.4 147.4 L1110.8 147.3 L1112.3 147.2 L1113.8 147.1 L1115.2 146.9 L1116.7 146.7 L1118.1 146.5 L1119.5 146.2 L1121.0 146.0" fill="none" stroke="#B45309" stroke-width="1.2" stroke-opacity="0.7" stroke-dasharray="3 3" />
+
+    <!-- Primary Fourier prime-gap test curve -->
+    <path d="M889.0 148.2 L890.5 148.8 L891.9 149.4 L893.4 149.9 L894.8 150.4 L896.2 150.7 L897.7 151.0 L899.1 151.2 L900.6 151.3 L902.0 151.2 L903.5 150.9 L905.0 150.5 L906.4 150.0 L907.9 149.3 L909.3 148.4 L910.8 147.3 L912.2 146.1 L913.6 144.7 L915.1 143.2 L916.5 141.6 L918.0 139.9 L919.5 138.1 L920.9 136.3 L922.4 134.5 L923.8 132.7 L925.2 131.0 L926.7 129.4 L928.1 127.9 L929.6 126.6 L931.0 125.6 L932.5 124.8 L934.0 124.3 L935.4 124.1 L936.9 124.2 L938.3 124.7 L939.8 125.7 L941.2 126.9 L942.6 128.6 L944.1 130.7 L945.5 133.1 L947.0 135.9 L948.5 138.9 L949.9 142.3 L951.4 145.8 L952.8 149.5 L954.2 153.3 L955.7 157.2 L957.1 161.0 L958.6 164.7 L960.0 168.2 L961.5 171.5 L963.0 174.5 L964.4 177.1 L965.9 179.2 L967.3 180.8 L968.8 181.9 L970.2 182.3 L971.6 182.1 L973.1 181.3 L974.5 179.7 L976.0 177.6 L977.5 174.8 L978.9 171.3 L980.4 167.3 L981.8 162.8 L983.2 157.9 L984.7 152.5 L986.1 146.9 L987.6 141.1 L989.0 135.1 L990.5 129.2 L992.0 123.4 L993.4 117.8 L994.9 112.6 L996.3 107.7 L997.8 103.4 L999.2 99.6 L1000.6 96.6 L1002.1 94.3 L1003.5 92.7 L1005.0 92.0 L1006.5 92.7 L1007.9 94.3 L1009.4 96.6 L1010.8 99.6 L1012.2 103.4 L1013.7 107.7 L1015.1 112.6 L1016.6 117.8 L1018.0 123.4 L1019.5 129.2 L1021.0 135.1 L1022.4 141.1 L1023.9 146.9 L1025.3 152.5 L1026.8 157.9 L1028.2 162.8 L1029.7 167.3 L1031.1 171.3 L1032.5 174.8 L1034.0 177.6 L1035.5 179.7 L1036.9 181.3 L1038.3 182.1 L1039.8 182.3 L1041.2 181.9 L1042.7 180.8 L1044.2 179.2 L1045.6 177.1 L1047.0 174.5 L1048.5 171.5 L1050.0 168.2 L1051.4 164.7 L1052.8 161.0 L1054.3 157.2 L1055.8 153.3 L1057.2 149.5 L1058.7 145.8 L1060.1 142.3 L1061.5 138.9 L1063.0 135.9 L1064.5 133.1 L1065.9 130.7 L1067.3 128.6 L1068.8 126.9 L1070.2 125.7 L1071.7 124.7 L1073.2 124.2 L1074.6 124.1 L1076.0 124.3 L1077.5 124.8 L1079.0 125.6 L1080.4 126.6 L1081.8 127.9 L1083.3 129.4 L1084.8 131.0 L1086.2 132.7 L1087.7 134.5 L1089.1 136.3 L1090.5 138.1 L1092.0 139.9 L1093.5 141.6 L1094.9 143.2 L1096.3 144.7 L1097.8 146.1 L1099.2 147.3 L1100.7 148.4 L1102.2 149.3 L1103.6 150.0 L1105.0 150.5 L1106.5 150.9 L1108.0 151.2 L1109.4 151.3 L1110.8 151.2 L1112.3 151.0 L1113.8 150.7 L1115.2 150.4 L1116.7 149.9 L1118.1 149.4 L1119.5 148.8 L1121.0 148.2" fill="none" stroke="#C2410C" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Fixed lattice nodes -->
+    <circle cx="1005" cy="92" r="3.5" fill="#047857" />
+    <circle cx="959" cy="144" r="3" fill="#1D4ED8" />
+    <circle cx="1051" cy="144" r="3" fill="#1D4ED8" />
+    <circle cx="1077" cy="58" r="3" fill="#B45309" />
+  </g>
+
+  <!-- Technical plate caption -->
+  <text x="868" y="42" fill="#6E6D66" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="0.8">
+    H₃ ∩ Φ_A(t)  //  MONUMENTAL PLATE
+  </text>
+  <text x="868" y="222" fill="#6E6D66" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">
+    C⁺(36/11) ∈ [1.1990, 1.2063] · 0 sorry
+  </text>
+</svg>
