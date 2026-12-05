@@ -32,11 +32,11 @@ Publicly disclosed and patched advisories only; coordinated disclosures remain p
 
 | ID | Target | Severity | Class | Summary |
 | :--- | :--- | :---: | :---: | :--- |
-| [**`CVE-2026-62283`**](https://github.com/nezhahq/nezha/security/advisories/GHSA-q6xx-5vr8-p898)<br /><sub>`GHSA-q6xx-5vr8-p898`</sub> | `nezhahq/nezha` | 🔴 Critical | `CWE-639` | Cross-tenant WebSocket terminal & file-manager hijack via unverified stream UUID lookup (`2026-05-26`) |
-| [**`CVE-2026-94609`**](https://github.com/goauthentik/authentik/security/advisories/GHSA-h6c5-mpvq-j4jc)<br /><sub>`GHSA-h6c5-mpvq-j4jc`</sub> | `goauthentik/authentik` | 🟠 High | `CWE-269` | Delegated group & user management privilege escalation to superuser above RBAC clearance (`2026-09-09`) |
-| [**`GHSA-cq5q-r4h3-c83v`**](https://github.com/Dokploy/dokploy/security/advisories/GHSA-cq5q-r4h3-c83v) | `Dokploy/dokploy` | 🟠 High | `CWE-918` | Custom notification webhook SSRF accepting unvalidated URLs & arbitrary headers (`2026-11-12`) |
-| [**`CVE-2026-59812`**](https://github.com/coollabsio/coolify/security/advisories/GHSA-rj98-h55q-w69f)<br /><sub>`GHSA-rj98-h55q-w69f`</sub> | `coollabsio/coolify` | 🟡 Medium | `CWE-918` | `SafeWebhookUrl` SSRF bypass via IPv4-mapped IPv6, ULA, DNS rebinding & `cluster.local` (`2026-12-01`) |
-| [**`CVE-2026-49993`**](https://github.com/nuxt/nuxt/security/advisories/GHSA-x6qj-4h56-5rj5)<br /><sub>`GHSA-x6qj-4h56-5rj5`</sub> | `nuxt/nuxt` | 🟡 Medium | `CWE-346` | Dev-server same-origin bypass in `@nuxt/webpack-builder` & `@nuxt/rspack-builder` when fetch headers are absent (`2026-06-02`) |
+| [**`CVE-2026-62283`**](https://github.com/nezhahq/nezha/security/advisories/GHSA-q6xx-5vr8-p898)<br /><sub>`GHSA-q6xx-5vr8-p898`</sub> | `nezhahq/nezha` | **Critical** | `CWE-639` | Cross-tenant WebSocket terminal & file-manager hijack via unverified stream UUID lookup (`2026-05-26`) |
+| [**`CVE-2026-94609`**](https://github.com/goauthentik/authentik/security/advisories/GHSA-h6c5-mpvq-j4jc)<br /><sub>`GHSA-h6c5-mpvq-j4jc`</sub> | `goauthentik/authentik` | **High** | `CWE-269` | Delegated group & user management privilege escalation to superuser above RBAC clearance (`2026-09-09`) |
+| [**`GHSA-cq5q-r4h3-c83v`**](https://github.com/Dokploy/dokploy/security/advisories/GHSA-cq5q-r4h3-c83v) | `Dokploy/dokploy` | **High** | `CWE-918` | Custom notification webhook SSRF accepting unvalidated URLs & arbitrary headers (`2026-11-12`) |
+| [**`CVE-2026-59812`**](https://github.com/coollabsio/coolify/security/advisories/GHSA-rj98-h55q-w69f)<br /><sub>`GHSA-rj98-h55q-w69f`</sub> | `coollabsio/coolify` | Medium | `CWE-918` | `SafeWebhookUrl` SSRF bypass via IPv4-mapped IPv6, ULA, DNS rebinding & `cluster.local` (`2026-12-01`) |
+| [**`CVE-2026-49993`**](https://github.com/nuxt/nuxt/security/advisories/GHSA-x6qj-4h56-5rj5)<br /><sub>`GHSA-x6qj-4h56-5rj5`</sub> | `nuxt/nuxt` | Medium | `CWE-346` | Dev-server same-origin bypass in `@nuxt/webpack-builder` & `@nuxt/rspack-builder` when fetch headers are absent (`2026-06-02`) |
 
 ### Mathematics & Formal Verification (CERN / Zenodo)
 
