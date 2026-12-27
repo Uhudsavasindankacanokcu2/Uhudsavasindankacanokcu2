@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 184" width="880" height="184" role="img" aria-label="Berkan Sal - Security Research and Systems">
+  <rect x="0.5" y="0.5" width="879" height="183" rx="6" fill="#f8f7f3" stroke="#c7c4bc" stroke-width="1"/>
+  <line x1="28" y1="44" x2="852" y2="44" stroke="#dedbd2" stroke-width="1"/>
+  <line x1="28" y1="136" x2="852" y2="136" stroke="#dedbd2" stroke-width="1"/>
+
+  <text x="32" y="28" fill="#111110" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.8">BERKAN SAL</text>
+  <text x="848" y="28" text-anchor="end" fill="#615e57" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.4">SECURITY RESEARCH &amp; SYSTEMS &#183; ANKARA</text>
+
+  <text x="32" y="99" fill="#111110" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="29" font-weight="400" letter-spacing="-0.2">Freedom is just an illusion, thats my conclusion</text>
+
+  <g transform="translate(736, 56)" fill="none" stroke="#c7c4bc" stroke-width="1.15">
+    <rect x="0" y="0" width="112" height="68" stroke="#dedbd2" stroke-width="1"/>
+    <line x1="0" y1="34" x2="112" y2="34" stroke="#dedbd2" stroke-width="0.9"/>
+    <line x1="56" y1="0" x2="56" y2="68" stroke="#dedbd2" stroke-width="0.9"/>
+    <path d="M 4 50 C 20 50, 26 12, 42 12 C 56 12, 58 58, 74 58 C 88 58, 94 22, 108 22" stroke="#615e57" stroke-width="1.35"/>
+    <path d="M 4 42 C 22 42, 32 24, 56 24 C 80 24, 90 46, 108 46" stroke="#928e85" stroke-width="1" stroke-dasharray="2 3"/>
+    <circle cx="42" cy="12" r="2.2" fill="#111110" stroke="none"/>
+    <circle cx="74" cy="58" r="2.2" fill="#615e57" stroke="none"/>
+  </g>
+
+  <text x="32" y="162" fill="#2b2a27" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="0.2">01  C / Go / K8s Advisories</text>
+  <text x="312" y="162" fill="#2b2a27" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="0.2">02  Zero-Dependency CLI Systems</text>
+  <text x="646" y="162" fill="#2b2a27" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="0.2">03  Lean 4 Formal Proofs</text>
+</svg>

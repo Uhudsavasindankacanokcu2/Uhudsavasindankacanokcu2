@@ -1,42 +1,47 @@
-### Berkan Sal
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/masthead-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/masthead-light.svg" />
+  <img alt="Berkan Sal" src="assets/masthead-dark.svg" width="100%" />
+</picture>
 
-*Freedom is just an illusion, thats my conclusion*
+Electrical &amp; electronics engineer and security researcher based in Ankara. I focus on authorization, parser, and network-isolation flaws across C, Go, Rust, and Kubernetes infrastructure, machine-checked Lean 4 proofs in number theory, and standalone single-binary developer tools.
 
-Electrical & electronics engineer and security researcher in Ankara. Most of my work is finding authorization, parser, and network-isolation bugs in production infrastructure (`C`, `Go`, `Rust`, Kubernetes) and formalizing number-theory bounds in Lean 4.
+[berkansal.com](https://berkansal.com/) · [cv](https://berkansal.com/cv/) · [orcid](https://orcid.org/0009-0009-5735-5367) · [hackerone](https://hackerone.com/uhudsavasindankacanokcu2) · [linkedin](https://www.linkedin.com/in/berkansal) · [email](mailto:berkansal4545@gmail.com)
 
-[berkansal.com](https://berkansal.com/) · [cv](https://berkansal.com/cv/) · [orcid](https://orcid.org/0009-0009-5735-5367) · [hackerone](https://hackerone.com/uhudsavasindankacanokcu2) · [linkedin](https://www.linkedin.com/in/berkansal) · [berkansal4545@gmail.com](mailto:berkansal4545@gmail.com)
+### Published Advisories
 
-#### Advisories
+| Advisory | Target | Summary |
+| --- | --- | --- |
+| [`CVE-2026-62283`](https://github.com/nezhahq/nezha/security/advisories/GHSA-q6xx-5vr8-p898) | `nezhahq/nezha` | Cross-tenant WebSocket terminal and file-manager hijack via unverified stream UUID |
+| [`GHSA-4mhq-wpmx-f3h2`](https://github.com/envoyproxy/gateway/security/advisories/GHSA-4mhq-wpmx-f3h2) | `envoyproxy/gateway` | Dynamic Forward Proxy loopback RBAC bypass via uppercase or trailing-dot hostnames |
+| [`CVE-2026-94609`](https://github.com/goauthentik/authentik/security/advisories/GHSA-h6c5-mpvq-j4jc) | `goauthentik/authentik` | Delegated user and group management escalation to superuser |
+| [`GHSA-g2j2-cwr8-7p65`](https://github.com/kedacore/keda/security/advisories/GHSA-g2j2-cwr8-7p65) | `kedacore/keda` | Operator pod arbitrary file read via MySQL scaler `allowAllFiles` |
+| [`GHSA-cq5q-r4h3-c83v`](https://github.com/Dokploy/dokploy/security/advisories/GHSA-cq5q-r4h3-c83v) | `Dokploy/dokploy` | Custom notification webhook SSRF with arbitrary request headers |
+| [`GHSA-88xg-ghwr-26cr`](https://github.com/gitroomhq/postiz-app/security/advisories/GHSA-88xg-ghwr-26cr) | `gitroomhq/postiz-app` | SSRF filter bypass via IPv4-mapped and IPv4-compatible IPv6 addresses |
+| [`CVE-2026-59812`](https://github.com/coollabsio/coolify/security/advisories/GHSA-rj98-h55q-w69f) | `coollabsio/coolify` | `SafeWebhookUrl` bypass via IPv6 ULA, DNS rebinding, and `cluster.local` |
+| [`CVE-2026-49993`](https://github.com/nuxt/nuxt/security/advisories/GHSA-x6qj-4h56-5rj5) | `nuxt/nuxt` | Dev-server origin check bypass when `Sec-Fetch-*` headers are absent |
 
-- [`CVE-2026-62283`](https://github.com/nezhahq/nezha/security/advisories/GHSA-q6xx-5vr8-p898) (`nezhahq/nezha`, critical) - cross-tenant WebSocket terminal and file-manager hijack via unverified stream UUID
-- [`GHSA-4mhq-wpmx-f3h2`](https://github.com/envoyproxy/gateway/security/advisories/GHSA-4mhq-wpmx-f3h2) (`envoyproxy/gateway`, high) - Dynamic Forward Proxy loopback RBAC bypass via uppercase or trailing-dot hostnames
-- [`CVE-2026-94609`](https://github.com/goauthentik/authentik/security/advisories/GHSA-h6c5-mpvq-j4jc) (`goauthentik/authentik`, high) - delegated user/group management escalation to superuser
-- [`GHSA-g2j2-cwr8-7p65`](https://github.com/kedacore/keda/security/advisories/GHSA-g2j2-cwr8-7p65) (`kedacore/keda`, high) - operator pod arbitrary file read via MySQL scaler `allowAllFiles`
-- [`GHSA-cq5q-r4h3-c83v`](https://github.com/Dokploy/dokploy/security/advisories/GHSA-cq5q-r4h3-c83v) (`Dokploy/dokploy`, high) - custom notification webhook SSRF with arbitrary request headers
-- [`GHSA-88xg-ghwr-26cr`](https://github.com/gitroomhq/postiz-app/security/advisories/GHSA-88xg-ghwr-26cr) (`gitroomhq/postiz-app`, medium) - SSRF filter bypass via IPv4-mapped and IPv4-compatible IPv6 addresses
-- [`CVE-2026-59812`](https://github.com/coollabsio/coolify/security/advisories/GHSA-rj98-h55q-w69f) (`coollabsio/coolify`, medium) - `SafeWebhookUrl` bypass via IPv6 ULA, DNS rebinding, and `cluster.local`
-- [`CVE-2026-49993`](https://github.com/nuxt/nuxt/security/advisories/GHSA-x6qj-4h56-5rj5) (`nuxt/nuxt`, medium) - dev-server origin check bypass when `Sec-Fetch-*` headers are absent
+### Systems &amp; CLI Tools
 
-#### Upstream patches
+Zero-dependency standalone binaries in Rust and Go. Install any tool via `brew install Uhudsavasindankacanokcu2/tap/<name>`.
 
-- [`axboe/liburing#1702`](https://github.com/axboe/liburing/pull/1702) - signed overflow and ring-size bounds checks in `io_uring_get_sqe()`
-- [`kamailio/kamailio#5248`](https://github.com/kamailio/kamailio/pull/5248) - bounds-checked SIP header parser fixes
-- [`formbricks/formbricks#8946`](https://github.com/formbricks/formbricks/pull/8946) - strict CIDR webhook IP denylist matching
-- [`google/flatbuffers#9506`](https://github.com/google/flatbuffers/pull/9506) - Swift struct union offset and vector length verification
-- [`GoogleContainerTools/config-sync#2345`](https://github.com/GoogleContainerTools/config-sync/pull/2345) - fail-closed `ResourceGroup` decoding in admission webhook
+| Project | Stack | Purpose |
+| --- | --- | --- |
+| [`faultline`](https://github.com/Uhudsavasindankacanokcu2/faultline) | Rust | Drain log template miner, pass-vs-fail log differ, systemd journal &amp; OTLP/HAR crash localizer |
+| [`unburn`](https://github.com/Uhudsavasindankacanokcu2/unburn) | Go | Offline AI agent token FinOps ledger, O(N^2) turn-tax autopsy, OTLP GenAI &amp; MCP schema profiler |
+| [`pdfsurgeon`](https://github.com/Uhudsavasindankacanokcu2/pdfsurgeon) | Rust | PDF revision/X-Ray auditor, physical glyph redactor, AcroForm filler &amp; PKCS#7 signature verifier |
+| [`stepback`](https://github.com/Uhudsavasindankacanokcu2/stepback) | Rust | APFS `clonefile` and Linux `FICLONE` workspace + SQLite snapshots, command rollback &amp; CoW forks |
+| [`lifesql`](https://github.com/Uhudsavasindankacanokcu2/lifesql) | Rust | Personal data warehouse (mbox, chat, Apple Health, bank CSV/OFX) into a standalone SQLite3 file |
+| [`briefmap`](https://github.com/Uhudsavasindankacanokcu2/briefmap) | Go | Token-budgeted call-graph context slicer, stack-trace localizer &amp; Mermaid blast-radius engine |
+| [`undrift`](https://github.com/Uhudsavasindankacanokcu2/undrift) | Go | Cross-checks docs, flags, env vars, OpenAPI routes &amp; SQL migrations against live repository code |
+| [`citeproof`](https://github.com/Uhudsavasindankacanokcu2/citeproof) | Go | Verifies BibTeX, LaTeX, Markdown, DOI, arXiv, PubMed, US/EU/UK law, RFC &amp; CVE citations |
+| [`unclause`](https://github.com/Uhudsavasindankacanokcu2/unclause) | Rust | Offline US/EU/UK contract, ToS &amp; itemized medical/vendor invoice auditor with counter-redlines |
+| [`unpipe`](https://github.com/Uhudsavasindankacanokcu2/unpipe) | Go | GitHub Actions, GitLab CI &amp; Azure Pipelines security auditor, SHA pinner &amp; minimal permissions |
 
-#### Papers
+Also in [`homebrew-tap`](https://github.com/Uhudsavasindankacanokcu2/homebrew-tap): [`unskill`](https://github.com/Uhudsavasindankacanokcu2/unskill) · [`unleak`](https://github.com/Uhudsavasindankacanokcu2/unleak) · [`unhack`](https://github.com/Uhudsavasindankacanokcu2/unhack) · [`reproof`](https://github.com/Uhudsavasindankacanokcu2/reproof) · [`airghost`](https://github.com/Uhudsavasindankacanokcu2/airghost) · [`unphone`](https://github.com/Uhudsavasindankacanokcu2/unphone)
 
-- *Mixed (e, f) Eisenstein-Honda Formal Groups: Frobenius Potentials, Torsion Ramification, and Mod-p Ribet-Stickelberger-Serre Classification* - Zenodo [`10.5281/zenodo.24794953`](https://doi.org/10.5281/zenodo.24794953) · [pdf](https://berkansal.com/papers/paper1-eisenstein-honda-formal-groups.pdf) · [lean4](https://berkansal.com/proofs/MixedEisensteinHondaComplete.lean) (`0 sorry`)
-- *Tight Primal-Dual Enclosures of the Carneiro-Milinovich-Soundararajan Fourier Constants and Explicit Prime-Gap Consequences* - Zenodo [`10.5281/zenodo.24795546`](https://doi.org/10.5281/zenodo.24795546) · [pdf](https://berkansal.com/papers/paper2-primal-dual-fourier-prime-gaps.pdf) · [lean4](https://berkansal.com/proofs/FourierPrimalDualComplete.lean) (`0 sorry`)
+### Upstream Patches &amp; Formal Verification
 
-#### Tools
-
-- [`faultline`](https://github.com/Uhudsavasindankacanokcu2/faultline) - Drain-tree log template miner, pass-vs-fail structural log differ, OTLP/HAR waterfall analyzer, and first-domino crash localizer in Rust
-- [`unburn`](https://github.com/Uhudsavasindankacanokcu2/unburn) - offline AI agent token FinOps ledger, O(N^2) turn-tax autopsy, prompt-cache bust detector, and MCP schema profiler in Go
-- [`pdfsurgeon`](https://github.com/Uhudsavasindankacanokcu2/pdfsurgeon) - inspect PDF revision history, strip hidden text/EXIF/JS, fill AcroForms, and scrub glyph streams in Rust
-- [`citeproof`](https://github.com/Uhudsavasindankacanokcu2/citeproof) - verify BibTeX, LaTeX, and Markdown citations against Crossref, arXiv, PubMed, DBLP, CourtListener, RFCs, and OSV
-- [`stepback`](https://github.com/Uhudsavasindankacanokcu2/stepback) - APFS `clonefile` and Linux `FICLONE` workspace + SQLite snapshots, command rollback, and CoW forks
-- [`lifesql`](https://github.com/Uhudsavasindankacanokcu2/lifesql) - import mbox, chat exports, Apple Health, bank CSV/OFX, and browser DBs into a raw SQLite3 file
-- [`unclause`](https://github.com/Uhudsavasindankacanokcu2/unclause) - offline contract, Terms-of-Service, and itemized medical/vendor invoice auditor in Rust (44 US/EU/UK rules + custom playbooks)
-- [`briefmap`](https://github.com/Uhudsavasindankacanokcu2/briefmap) · [`undrift`](https://github.com/Uhudsavasindankacanokcu2/undrift) · [`unpipe`](https://github.com/Uhudsavasindankacanokcu2/unpipe) · [`unskill`](https://github.com/Uhudsavasindankacanokcu2/unskill) · [`unleak`](https://github.com/Uhudsavasindankacanokcu2/unleak) · [`reproof`](https://github.com/Uhudsavasindankacanokcu2/reproof) · [`unhack`](https://github.com/Uhudsavasindankacanokcu2/unhack) · [`unphone`](https://github.com/Uhudsavasindankacanokcu2/unphone) · [`airghost`](https://github.com/Uhudsavasindankacanokcu2/airghost) · [`rynxs-agentos`](https://github.com/Uhudsavasindankacanokcu2/rynxs-agentos)
+- **Upstream patches:** [`axboe/liburing#1702`](https://github.com/axboe/liburing/pull/1702) (`io_uring_get_sqe` overflow bounds) · [`kamailio/kamailio#5248`](https://github.com/kamailio/kamailio/pull/5248) (SIP parser bounds) · [`formbricks/formbricks#8946`](https://github.com/formbricks/formbricks/pull/8946) (CIDR webhook denylist) · [`google/flatbuffers#9506`](https://github.com/google/flatbuffers/pull/9506) (Swift struct verifier) · [`GoogleContainerTools/config-sync#2345`](https://github.com/GoogleContainerTools/config-sync/pull/2345) (fail-closed admission decode)
+- **Lean 4 (`0 sorry`):** *Mixed (e, f) Eisenstein-Honda Formal Groups* ([`10.5281/zenodo.24794953`](https://doi.org/10.5281/zenodo.24794953) · [pdf](https://berkansal.com/papers/paper1-eisenstein-honda-formal-groups.pdf) · [lean4](https://berkansal.com/proofs/MixedEisensteinHondaComplete.lean))
+- **Lean 4 (`0 sorry`):** *Tight Primal-Dual Enclosures of the Carneiro-Milinovich-Soundararajan Fourier Constants* ([`10.5281/zenodo.24795546`](https://doi.org/10.5281/zenodo.24795546) · [pdf](https://berkansal.com/papers/paper2-primal-dual-fourier-prime-gaps.pdf) · [lean4](https://berkansal.com/proofs/FourierPrimalDualComplete.lean))
