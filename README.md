@@ -32,9 +32,11 @@ Electrical & electronics engineer and security researcher in Ankara. Most of my 
 
 #### Tools
 
+- [`faultline`](https://github.com/Uhudsavasindankacanokcu2/faultline) - Drain-tree log template miner, pass-vs-fail structural log differ, OTLP/HAR waterfall analyzer, and first-domino crash localizer in Rust
+- [`unburn`](https://github.com/Uhudsavasindankacanokcu2/unburn) - offline AI agent token FinOps ledger, O(N^2) turn-tax autopsy, prompt-cache bust detector, and MCP schema profiler in Go
 - [`pdfsurgeon`](https://github.com/Uhudsavasindankacanokcu2/pdfsurgeon) - inspect PDF revision history, strip hidden text/EXIF/JS, fill AcroForms, and scrub glyph streams in Rust
 - [`citeproof`](https://github.com/Uhudsavasindankacanokcu2/citeproof) - verify BibTeX, LaTeX, and Markdown citations against Crossref, arXiv, PubMed, DBLP, CourtListener, RFCs, and OSV
 - [`stepback`](https://github.com/Uhudsavasindankacanokcu2/stepback) - APFS `clonefile` and Linux `FICLONE` workspace + SQLite snapshots, command rollback, and CoW forks
 - [`lifesql`](https://github.com/Uhudsavasindankacanokcu2/lifesql) - import mbox, chat exports, Apple Health, bank CSV/OFX, and browser DBs into a raw SQLite3 file
-- [`unclause`](https://github.com/Uhudsavasindankacanokcu2/unclause) - offline contract, Terms-of-Service, and itemized medical/vendor invoice auditor in Rust
+- [`unclause`](https://github.com/Uhudsavasindankacanokcu2/unclause) - offline contract, Terms-of-Service, and itemized medical/vendor invoice auditor in Rust (44 US/EU/UK rules + custom playbooks)
 - [`briefmap`](https://github.com/Uhudsavasindankacanokcu2/briefmap) · [`undrift`](https://github.com/Uhudsavasindankacanokcu2/undrift) · [`unpipe`](https://github.com/Uhudsavasindankacanokcu2/unpipe) · [`unskill`](https://github.com/Uhudsavasindankacanokcu2/unskill) · [`unleak`](https://github.com/Uhudsavasindankacanokcu2/unleak) · [`reproof`](https://github.com/Uhudsavasindankacanokcu2/reproof) · [`unhack`](https://github.com/Uhudsavasindankacanokcu2/unhack) · [`unphone`](https://github.com/Uhudsavasindankacanokcu2/unphone) · [`airghost`](https://github.com/Uhudsavasindankacanokcu2/airghost) · [`rynxs-agentos`](https://github.com/Uhudsavasindankacanokcu2/rynxs-agentos)
