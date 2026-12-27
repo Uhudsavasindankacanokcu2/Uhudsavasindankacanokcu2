@@ -27,6 +27,8 @@ Zero-dependency standalone binaries in Rust and Go. Install any tool via `brew i
 
 | Project | Stack | Purpose |
 | --- | --- | --- |
+| [`counterex`](https://github.com/Uhudsavasindankacanokcu2/counterex) | Rust | Finite-state model checker, clean-room CDCL bitvector overflow prover &amp; AB-BA lock-cycle scanner |
+| [`unclash`](https://github.com/Uhudsavasindankacanokcu2/unclash) | Go | Structural 3-way Git merge driver, cross-file semantic build-poison detector &amp; multi-agent coordinator |
 | [`zerolock`](https://github.com/Uhudsavasindankacanokcu2/zerolock) | Rust | Offline zero-downtime SQL migration lock simulator, table-rewrite detector &amp; expand-contract rewriter |
 | [`unlayer`](https://github.com/Uhudsavasindankacanokcu2/unlayer) | Go | Offline OCI/Docker layer X-Ray, OverlayFS whiteout &amp; deleted-secret hunter, Dockerfile slimmer |
 | [`faultline`](https://github.com/Uhudsavasindankacanokcu2/faultline) | Rust | Drain log template miner, pass-vs-fail log differ, systemd journal &amp; OTLP/HAR crash localizer |
