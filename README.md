@@ -27,13 +27,15 @@ Zero-dependency standalone binaries in Rust and Go. Install any tool via `brew i
 
 | Project | Stack | Purpose |
 | --- | --- | --- |
+| [`zerolock`](https://github.com/Uhudsavasindankacanokcu2/zerolock) | Rust | Offline zero-downtime SQL migration lock simulator, table-rewrite detector &amp; expand-contract rewriter |
+| [`unlayer`](https://github.com/Uhudsavasindankacanokcu2/unlayer) | Go | Offline OCI/Docker layer X-Ray, OverlayFS whiteout &amp; deleted-secret hunter, Dockerfile slimmer |
 | [`faultline`](https://github.com/Uhudsavasindankacanokcu2/faultline) | Rust | Drain log template miner, pass-vs-fail log differ, systemd journal &amp; OTLP/HAR crash localizer |
 | [`unburn`](https://github.com/Uhudsavasindankacanokcu2/unburn) | Go | Offline AI agent token FinOps ledger, O(N^2) turn-tax autopsy, OTLP GenAI &amp; MCP schema profiler |
 | [`pdfsurgeon`](https://github.com/Uhudsavasindankacanokcu2/pdfsurgeon) | Rust | PDF revision/X-Ray auditor, physical glyph redactor, AcroForm filler &amp; PKCS#7 signature verifier |
 | [`stepback`](https://github.com/Uhudsavasindankacanokcu2/stepback) | Rust | APFS `clonefile` and Linux `FICLONE` workspace + SQLite snapshots, command rollback &amp; CoW forks |
 | [`lifesql`](https://github.com/Uhudsavasindankacanokcu2/lifesql) | Rust | Personal data warehouse (mbox, chat, Apple Health, bank CSV/OFX) into a standalone SQLite3 file |
 | [`briefmap`](https://github.com/Uhudsavasindankacanokcu2/briefmap) | Go | Token-budgeted call-graph context slicer, stack-trace localizer &amp; Mermaid blast-radius engine |
-| [`undrift`](https://github.com/Uhudsavasindankacanokcu2/undrift) | Go | Cross-checks docs, flags, env vars, OpenAPI routes &amp; SQL migrations against live repository code |
+| [`undrift`](https://github.com/Uhudsavasindankacanokcu2/undrift) | Rust | Cross-checks docs, flags, env vars, OpenAPI routes &amp; SQL migrations against live repository code |
 | [`citeproof`](https://github.com/Uhudsavasindankacanokcu2/citeproof) | Go | Verifies BibTeX, LaTeX, Markdown, DOI, arXiv, PubMed, US/EU/UK law, RFC &amp; CVE citations |
 | [`unclause`](https://github.com/Uhudsavasindankacanokcu2/unclause) | Rust | Offline US/EU/UK contract, ToS &amp; itemized medical/vendor invoice auditor with counter-redlines |
 | [`unpipe`](https://github.com/Uhudsavasindankacanokcu2/unpipe) | Go | GitHub Actions, GitLab CI &amp; Azure Pipelines security auditor, SHA pinner &amp; minimal permissions |
