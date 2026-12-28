@@ -23,10 +23,13 @@ Electrical &amp; electronics engineer and security researcher based in Ankara. I
 
 ### Systems &amp; CLI Tools
 
-Zero-dependency standalone binaries in Rust and Go. Install any tool via `brew install Uhudsavasindankacanokcu2/tap/<name>`.
+Zero-dependency standalone binaries in Blood, Rust, and Go. Install Go/Rust tools via `brew install Uhudsavasindankacanokcu2/tap/<name>`.
 
 | Project | Stack | Purpose |
 | --- | --- | --- |
+| [`vein`](https://github.com/Uhudsavasindankacanokcu2/vein) | Blood | Equality-saturation (e-graph) algebraic, bitwise &amp; tensor superoptimizer (`O(N^3) -> O(N^2)`, 5.88x–6.36x live speedup, Blood/Rust/C99/WGSL codegen) |
+| [`mantissa`](https://github.com/Uhudsavasindankacanokcu2/mantissa) | Blood | Error-bounded mixed-precision auto-tuner &amp; bit-exact FP8/BF16/INT4 compute compressor (up to 10.24x storage &amp; 26.31x Horowitz energy reduction) |
+| [`tiler`](https://github.com/Uhudsavasindankacanokcu2/tiler) | Blood | Flash-style online loop tiler, operator fusion &amp; exact set-associative L1/L2/DRAM cache + Roofline engine (15.18x GEMM &amp; 4.00x FlashAttn DRAM cut) |
 | [`keycage`](https://github.com/Uhudsavasindankacanokcu2/keycage) | Go | Zero-secret local runtime &amp; TLS 1.3 credential firewall: phantom tokens, AWS SigV4 re-signing, exfil kill-switch &amp; OS sandbox |
 | [`klangr`](https://github.com/Uhudsavasindankacanokcu2/klangr) | Rust / WASM | Headless audio DSP, SMF `.mid` import, FFT convolution reverb, bilinear STFT &amp; 4x BS.1770-4 LUFS ([play studio](https://uhudsavasindankacanokcu2.github.io/klangr/)) |
 | [`kirca`](https://github.com/Uhudsavasindankacanokcu2/kirca) | Rust / WASM | Headless SPICE (Zener/NPN BJT), 45-deg mitered 2L/4L PCB, IPC-2141 `Z0`, KiCad 8 (`.kicad_pcb`/`.kicad_sch`) &amp; Gerber ([live studio](https://uhudsavasindankacanokcu2.github.io/kirca/)) |
