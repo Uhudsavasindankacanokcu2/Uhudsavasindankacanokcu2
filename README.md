@@ -27,11 +27,12 @@ Zero-dependency standalone binaries in Rust and Go. Install any tool via `brew i
 
 | Project | Stack | Purpose |
 | --- | --- | --- |
-| [`kirca`](https://github.com/Uhudsavasindankacanokcu2/kirca) | Rust / WASM | Headless SPICE simulator, 2-layer PCB auto-router, IPC-2221 thermal DRC &amp; Gerber/KiCad 8 ([live studio](https://uhudsavasindankacanokcu2.github.io/kirca/)) |
+| [`klangr`](https://github.com/Uhudsavasindankacanokcu2/klangr) | Rust / WASM | Headless audio DSP, modular synth, FFT spectrogram &amp; ITU-R BS.1770 LUFS mastering ([play studio](https://uhudsavasindankacanokcu2.github.io/klangr/)) |
+| [`kirca`](https://github.com/Uhudsavasindankacanokcu2/kirca) | Rust / WASM | Headless SPICE simulator, 2L/4L PCB router, IPC-2221 thermal DRC, Gerber/KiCad 8 &amp; `.s2p` ([live studio](https://uhudsavasindankacanokcu2.github.io/kirca/)) |
 | [`uncheat`](https://github.com/Uhudsavasindankacanokcu2/uncheat) | Rust | Anti-reward-hacking diff auditor, atomic Red-to-Green prover &amp; micro-mutation gate for AI coding agents |
-| [`counterex`](https://github.com/Uhudsavasindankacanokcu2/counterex) | Rust | Finite-state model checker, TLA+/Alloy importer, CDCL bitvector overflow prover &amp; AB-BA lock scanner |
+| [`counterex`](https://github.com/Uhudsavasindankacanokcu2/counterex) | Rust / WASM | Finite-state model checker, TLA+/Alloy importer, CDCL bitvector overflow prover &amp; lock scanner ([live studio](https://uhudsavasindankacanokcu2.github.io/counterex/)) |
 | [`unclash`](https://github.com/Uhudsavasindankacanokcu2/unclash) | Go | Structural 3-way Git merge driver, cross-file semantic build-poison detector &amp; multi-agent coordinator |
-| [`zerolock`](https://github.com/Uhudsavasindankacanokcu2/zerolock) | Rust | Offline zero-downtime SQL migration lock simulator, table-rewrite detector &amp; expand-contract rewriter |
+| [`zerolock`](https://github.com/Uhudsavasindankacanokcu2/zerolock) | Rust / WASM | Offline zero-downtime SQL migration lock simulator, table-rewrite detector &amp; expand-contract rewriter ([live studio](https://uhudsavasindankacanokcu2.github.io/zerolock/)) |
 | [`unlayer`](https://github.com/Uhudsavasindankacanokcu2/unlayer) | Go | Offline OCI/Docker layer X-Ray, OverlayFS whiteout &amp; deleted-secret hunter, Dockerfile slimmer |
 | [`faultline`](https://github.com/Uhudsavasindankacanokcu2/faultline) | Rust | Drain log template miner, pass-vs-fail log differ, systemd journal &amp; OTLP/HAR crash localizer |
 | [`unburn`](https://github.com/Uhudsavasindankacanokcu2/unburn) | Go | Offline AI agent token FinOps ledger, O(N^2) turn-tax autopsy, OTLP GenAI &amp; MCP schema profiler |
