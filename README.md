@@ -27,6 +27,7 @@ Zero-dependency standalone binaries in Rust and Go. Install any tool via `brew i
 
 | Project | Stack | Purpose |
 | --- | --- | --- |
+| [`kirca`](https://github.com/Uhudsavasindankacanokcu2/kirca) | Rust / WASM | Headless SPICE simulator, 2-layer PCB auto-router, IPC-2221 thermal DRC &amp; Gerber/KiCad 8 ([live studio](https://uhudsavasindankacanokcu2.github.io/kirca/)) |
 | [`uncheat`](https://github.com/Uhudsavasindankacanokcu2/uncheat) | Rust | Anti-reward-hacking diff auditor, atomic Red-to-Green prover &amp; micro-mutation gate for AI coding agents |
 | [`counterex`](https://github.com/Uhudsavasindankacanokcu2/counterex) | Rust | Finite-state model checker, TLA+/Alloy importer, CDCL bitvector overflow prover &amp; AB-BA lock scanner |
 | [`unclash`](https://github.com/Uhudsavasindankacanokcu2/unclash) | Go | Structural 3-way Git merge driver, cross-file semantic build-poison detector &amp; multi-agent coordinator |
