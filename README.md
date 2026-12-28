@@ -27,6 +27,7 @@ Zero-dependency standalone binaries in Rust and Go. Install any tool via `brew i
 
 | Project | Stack | Purpose |
 | --- | --- | --- |
+| [`keycage`](https://github.com/Uhudsavasindankacanokcu2/keycage) | Go | Zero-secret local runtime &amp; TLS 1.3 credential firewall: phantom tokens, AWS SigV4 re-signing, exfil kill-switch &amp; OS sandbox |
 | [`klangr`](https://github.com/Uhudsavasindankacanokcu2/klangr) | Rust / WASM | Headless audio DSP, SMF `.mid` import, FFT convolution reverb, bilinear STFT &amp; 4x BS.1770-4 LUFS ([play studio](https://uhudsavasindankacanokcu2.github.io/klangr/)) |
 | [`kirca`](https://github.com/Uhudsavasindankacanokcu2/kirca) | Rust / WASM | Headless SPICE (Zener/NPN BJT), 45-deg mitered 2L/4L PCB, IPC-2141 `Z0`, KiCad 8 (`.kicad_pcb`/`.kicad_sch`) &amp; Gerber ([live studio](https://uhudsavasindankacanokcu2.github.io/kirca/)) |
 | [`uncheat`](https://github.com/Uhudsavasindankacanokcu2/uncheat) | Rust | Anti-reward-hacking diff auditor, atomic Red-to-Green prover &amp; micro-mutation gate for AI coding agents |
