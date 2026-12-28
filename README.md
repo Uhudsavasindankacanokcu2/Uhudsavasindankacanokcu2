@@ -27,8 +27,8 @@ Zero-dependency standalone binaries in Rust and Go. Install any tool via `brew i
 
 | Project | Stack | Purpose |
 | --- | --- | --- |
-| [`klangr`](https://github.com/Uhudsavasindankacanokcu2/klangr) | Rust / WASM | Headless audio DSP, modular synth, FFT spectrogram &amp; ITU-R BS.1770 LUFS mastering ([play studio](https://uhudsavasindankacanokcu2.github.io/klangr/)) |
-| [`kirca`](https://github.com/Uhudsavasindankacanokcu2/kirca) | Rust / WASM | Headless SPICE simulator, 2L/4L PCB router, IPC-2221 thermal DRC, Gerber/KiCad 8 &amp; `.s2p` ([live studio](https://uhudsavasindankacanokcu2.github.io/kirca/)) |
+| [`klangr`](https://github.com/Uhudsavasindankacanokcu2/klangr) | Rust / WASM | Headless audio DSP, SMF `.mid` import, FFT convolution reverb, bilinear STFT &amp; 4x BS.1770-4 LUFS ([play studio](https://uhudsavasindankacanokcu2.github.io/klangr/)) |
+| [`kirca`](https://github.com/Uhudsavasindankacanokcu2/kirca) | Rust / WASM | Headless SPICE (Zener/NPN BJT), 45-deg mitered 2L/4L PCB, IPC-2141 `Z0`, KiCad 8 (`.kicad_pcb`/`.kicad_sch`) &amp; Gerber ([live studio](https://uhudsavasindankacanokcu2.github.io/kirca/)) |
 | [`uncheat`](https://github.com/Uhudsavasindankacanokcu2/uncheat) | Rust | Anti-reward-hacking diff auditor, atomic Red-to-Green prover &amp; micro-mutation gate for AI coding agents |
 | [`counterex`](https://github.com/Uhudsavasindankacanokcu2/counterex) | Rust / WASM | Finite-state model checker, TLA+/Alloy importer, CDCL bitvector overflow prover &amp; lock scanner ([live studio](https://uhudsavasindankacanokcu2.github.io/counterex/)) |
 | [`unclash`](https://github.com/Uhudsavasindankacanokcu2/unclash) | Go | Structural 3-way Git merge driver, cross-file semantic build-poison detector &amp; multi-agent coordinator |
