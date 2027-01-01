@@ -14,12 +14,14 @@ Electrical &amp; electronics engineer and security researcher based in Ankara. I
 | --- | --- | --- |
 | [`CVE-2026-62283`](https://github.com/nezhahq/nezha/security/advisories/GHSA-q6xx-5vr8-p898) | `nezhahq/nezha` | Cross-tenant WebSocket terminal and file-manager hijack via unverified stream UUID |
 | [`GHSA-4mhq-wpmx-f3h2`](https://github.com/envoyproxy/gateway/security/advisories/GHSA-4mhq-wpmx-f3h2) | `envoyproxy/gateway` | Dynamic Forward Proxy loopback RBAC bypass via uppercase or trailing-dot hostnames |
+| [`GHSA-rj9x-qj59-gwg6`](https://github.com/envoyproxy/gateway/security/advisories/GHSA-rj9x-qj59-gwg6) | `envoyproxy/gateway` | DynamicResolver backend SSRF to loopback, Envoy Admin, and cloud IMDS |
 | [`CVE-2026-94609`](https://github.com/goauthentik/authentik/security/advisories/GHSA-h6c5-mpvq-j4jc) | `goauthentik/authentik` | Delegated user and group management escalation to superuser |
 | [`GHSA-g2j2-cwr8-7p65`](https://github.com/kedacore/keda/security/advisories/GHSA-g2j2-cwr8-7p65) | `kedacore/keda` | Operator pod arbitrary file read via MySQL scaler `allowAllFiles` |
 | [`GHSA-cq5q-r4h3-c83v`](https://github.com/Dokploy/dokploy/security/advisories/GHSA-cq5q-r4h3-c83v) | `Dokploy/dokploy` | Custom notification webhook SSRF with arbitrary request headers |
-| [`GHSA-88xg-ghwr-26cr`](https://github.com/gitroomhq/postiz-app/security/advisories/GHSA-88xg-ghwr-26cr) | `gitroomhq/postiz-app` | SSRF filter bypass via IPv4-mapped and IPv4-compatible IPv6 addresses |
+| [`CVE-2026-149995`](https://github.com/gitroomhq/postiz-app/security/advisories/GHSA-88xg-ghwr-26cr) | `gitroomhq/postiz-app` | SSRF filter bypass via NAT64, 6to4, and IPv4-in-IPv6 address representations |
 | [`CVE-2026-59812`](https://github.com/coollabsio/coolify/security/advisories/GHSA-rj98-h55q-w69f) | `coollabsio/coolify` | `SafeWebhookUrl` bypass via IPv6 ULA, DNS rebinding, and `cluster.local` |
 | [`CVE-2026-49993`](https://github.com/nuxt/nuxt/security/advisories/GHSA-x6qj-4h56-5rj5) | `nuxt/nuxt` | Dev-server origin check bypass when `Sec-Fetch-*` headers are absent |
+| [`CVE-2026-135469`](https://www.cve.org/CVERecord?id=CVE-2026-135469) | `apache/wicket` | Missing cross-origin check in `WebSocketAwareResourceIsolationRequestCycleListener` |
 
 ### Systems &amp; CLI Tools
 
